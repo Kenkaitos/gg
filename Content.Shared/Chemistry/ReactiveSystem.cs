@@ -5,7 +5,6 @@ using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.Reagent;
 using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
-using Content.Goobstation.Maths.FixedPoint; // Goobstation
 using Content.Goobstation.Common.Chemistry;
 using Content.Shared.FixedPoint;
 
